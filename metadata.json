@@ -1,0 +1,6 @@
+{
+  "name": "俄羅斯方塊 BLOCKWERK",
+  "description": "極簡精密街機風格的經典俄羅斯方塊遊戲，支援 SRS 旋轉踢牆、暫存方塊、幽靈落點與連擊計分。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
